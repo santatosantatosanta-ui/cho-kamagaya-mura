@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>超・鎌ケ谷村</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon16.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <!-- ゲーム画面 -->
+    <div id="screen">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+      <!-- ポーズ・ミュートボタン（画面右上） -->
+      <button class="btn-sys" id="btn-pause" aria-label="ポーズ">Ⅱ</button>
+      <button class="btn-sys btn-mute-ui" id="btn-mute" aria-label="ミュート">♪</button>
+    </div>
+
+    <!-- タッチ操作（スマホ用・常時表示） -->
+    <div id="touch-controls">
+      <!-- 左手：移動 -->
+      <div id="pad-left">
+        <button class="btn-move" id="btn-left"  aria-label="左">◀</button>
+        <button class="btn-move" id="btn-down"  aria-label="しゃがむ">▼</button>
+        <button class="btn-move" id="btn-right" aria-label="右">▶</button>
+      </div>
+      <!-- 右手：アクション -->
+      <div id="pad-right">
+        <button class="btn-act" id="btn-attack" aria-label="攻撃">攻</button>
+        <button class="btn-act btn-jump" id="btn-jump" aria-label="ジャンプ">跳</button>
+      </div>
+    </div>
+
+    <p id="hint">スマホ：下のボタンで操作　／　PC：←→・スペース・Zキー　／　M：BGMミュート</p>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
